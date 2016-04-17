@@ -13,7 +13,7 @@
 
 `FRDWR` - Attribute for I/O functions for opening a file with Read/Write attributes.
 
-##I/O Module
+##I/O Functions
 
 **s64 io.open(string file,int attribute)** - Open a file.
 
