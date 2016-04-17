@@ -1,3 +1,14 @@
+##I/O Environment Variables
+`SET` - Seek SET value in u32 format for I/O functions.
+`CUR` - Seek CUR (Current) value in u32 format for I/O functions.
+`END` - Seek END value in u32 format for I/O functions.
+`FREAD` - Attribute for I/O functions for opening a file with Read attribute.
+`FWRITE` - Attribute for I/O functions for opening a file with Write attribute.
+`FCREATE` - Attribute for I/O functions for opening a file with Create/Write attributes.
+`FRDWR` - Attribute for I/O functions for opening a file with Read/Write attributes.
+
+##I/O Module
+
 **s64 io.open(string file,int attribute)** - Open a file.
 
 Sample usage: `fileStream = io.open("cache0:/file.txt",FCREATE)`
